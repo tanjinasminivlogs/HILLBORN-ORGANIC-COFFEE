@@ -253,7 +253,7 @@ All Met ✅
 ## 📂 File Structure
 
 ```
-d:\learning_html\
+./
 ├── 📄 index.html                    (Main website)
 ├── 🎨 styles.css                    (All styling)
 ├── ⚙️ script.js                     (Interactivity)
