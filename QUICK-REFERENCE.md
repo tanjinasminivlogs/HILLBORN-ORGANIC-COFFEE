@@ -3,7 +3,7 @@
 ## 📁 Project Files
 
 ```
-d:\learning_html\
+./
 ├── index.html              Main website (all HTML structure)
 ├── styles.css              Complete styling (all CSS)
 ├── script.js               Interactive features (JavaScript)
