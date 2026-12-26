@@ -176,7 +176,7 @@
 ## 📁 File Structure
 
 ```
-d:\learning_html\
+./
 ├── index.html
 ├── styles.css
 ├── script.js
