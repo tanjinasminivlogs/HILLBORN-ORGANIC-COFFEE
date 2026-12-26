@@ -22,8 +22,8 @@ A premium travel website for Hillborn Organic Coffee, an East African tour opera
 ## Tech stack
 
 - **HTML5** — semantic markup in `index.html`
-- **CSS3** — custom properties, Grid and Flexbox, with a coffee-inspired colour palette
-- **JavaScript** — vanilla JS for navigation and interactions
+- **CSS3** — custom properties, Grid and Flexbox in `styles.css`, with a coffee-inspired colour palette
+- **JavaScript** — vanilla JS in `script.js` for navigation and interactions
 - **Google Fonts** — Playfair Display and Inter
 - **Font Awesome** icons and **Unsplash** imagery
 
@@ -37,8 +37,6 @@ npx serve .
 
 Then open the local address it prints in your browser. You can also open `index.html` directly in a browser.
 
-> Note: `index.html` references `styles.css` and `script.js`, which are not currently included in this repository, so the page will render without its custom styling and scripts until those files are added.
-
 ## Documentation
 
 Project documentation is kept in this repository:
@@ -46,9 +44,9 @@ Project documentation is kept in this repository:
 - [Documentation index](DOCUMENTATION-INDEX.md) — overview of all project documents
 - [Start here](START-HERE.md) — project entry point
 - [Quick reference](QUICK-REFERENCE.md) — key project information at a glance
-- [Design system](DESIGN-SYSTEM.md) — colours, typography and design tokens
-- [Development guide](DEVELOPMENT-GUIDE.md) — development notes
-- [Features checklist](FEATURES-CHECKLIST.md) — feature list
+- [Brand guidelines](BRAND-GUIDELINES.md) — brand colours, typography and usage
+- [Component library](COMPONENT-LIBRARY.md) — reusable UI components
+- [Assets guide](ASSETS-GUIDE.md) — imagery and asset usage
+- [Testing checklist](TESTING-CHECKLIST.md) — testing checks
 - [Deployment guide](DEPLOYMENT.md) — deployment notes
-- [Maintenance guide](MAINTENANCE-GUIDE.md) — ongoing maintenance
 - [Project completion summary](PROJECT-COMPLETION-SUMMARY.md) — delivery summary
