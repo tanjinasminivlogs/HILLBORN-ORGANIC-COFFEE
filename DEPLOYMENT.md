@@ -3,7 +3,7 @@
 ## Quick Start
 
 1. **Download/Clone files**
-   - All files are in the `d:\learning_html\` directory
+   - All files are in the `./` directory
    - Ensure folder structure: `index.html`, `styles.css`, `script.js`, `assets/`
 
 2. **Add Images**
